@@ -1,0 +1,10 @@
+# shadcn instructions
+
+Use the latest version of Shadcn to install new components, like this command to add a button component:
+
+# JSX izohlari
+`{/* ... */}` ichida yozilgan izohlarni (commentlarni) hech qachon o'chirmang — ularni saqlab qoling.
+
+```bash
+pnpm dlx shadcn@latest add button
+```
